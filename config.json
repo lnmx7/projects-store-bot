@@ -1,0 +1,13 @@
+{
+  "dev": ["492319598599864322"],
+  "token": "توكن البوت",
+  "prefix": "$",
+  "serverid": "ID السيرفر",
+  "botid": "ID البوت",
+  "bankid": 123456789,
+  "probotid": "282859044593598464",
+  "clientrole": "ID رتبة المشتري",
+  "parent": "ID الكاتاقوري",
+  "channellog": "ID روم اللوق",
+  "reviewRoom": "https://discord.com/channels/رابط روم التقييم"
+}
