@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/projects-store-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/projects_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `ProBot` `Shop` `Tickets` `discord.js` `Dark Studio`
 
 ## 🚀 Setup
